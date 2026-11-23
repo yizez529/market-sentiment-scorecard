@@ -2266,5 +2266,33 @@
       "AAII_spread": -20.6,
       "CTA_proxy_pct": 66.7
     }
+  },
+  {
+    "as_of": "2026-11-23",
+    "timestamp_utc": "2026-11-23T10:07:52.387092Z",
+    "composite_score": 29.5,
+    "status_label": "偏超卖",
+    "status_zone": "moderate_oversold",
+    "dimension_scores": {
+      "volatility": 49.7,
+      "sentiment": 21.1,
+      "spx_breadth": 20.1,
+      "credit": 81.5,
+      "ndx": 13.8,
+      "cta": 0.0,
+      "momentum": 13.6
+    },
+    "headline": "评分 29.5 (偏超卖) — Claude 分析失败",
+    "verdict": "Claude 分析失败请检查 GitHub Actions 日志",
+    "key_indicators_snapshot": {
+      "VIX": 30.44,
+      "VXN": 45.25,
+      "SPX": 6910.39,
+      "NDX": 25028.98,
+      "HY_OAS": 352.0,
+      "fear_greed": 10.4,
+      "AAII_spread": -8.9,
+      "CTA_proxy_pct": 0
+    }
   }
 ]
