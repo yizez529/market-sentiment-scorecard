@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>美股市场情绪评分 — 2026-11-23</title>
+<title>美股市场情绪评分 — 2026-11-30</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,15 +11,15 @@
 
 <header>
   <h1>美股市场情绪评分</h1>
-  <p class="meta">2026-11-23 · 北京时间每日早 10 点更新</p>
+  <p class="meta">2026-11-30 · 北京时间每日早 10 点更新</p>
 </header>
 
-<section class="hero zone-moderate-oversold">
+<section class="hero zone-neutral">
   <div class="composite-row">
-    <div class="composite-score">29.5</div>
+    <div class="composite-score">46.8</div>
     <div class="composite-info">
-      <div class="composite-label">偏超卖</div>
-      <div class="composite-headline">评分 29.5 (偏超卖) — Claude 分析失败</div>
+      <div class="composite-label">中性</div>
+      <div class="composite-headline">评分 46.8（中性）— 信用稳固但 AI 链条深度超卖</div>
     </div>
   </div>
   <div class="composite-bar">
@@ -30,7 +30,7 @@
     <div class="bar-zone bar-zone-5" style="width:15%"></div>
     <div class="bar-zone bar-zone-6" style="width:15%"></div>
     <div class="bar-zone bar-zone-7" style="width:15%"></div>
-    <div class="bar-marker" style="left:29.5%"></div>
+    <div class="bar-marker" style="left:46.8%"></div>
   </div>
   <div class="composite-axis">
     <span>0 极度超卖</span>
@@ -41,8 +41,7 @@
 
 <section class="key-changes">
   <h2>🔑 关键驱动 &amp; 变化</h2>
-  <ul class="drivers"><li>Claude API 错误: All JSON parsing layers failed. Raw output (length 4789): {
-  "headline": "评分 29.5 (偏超卖) — 一周急挫 29 分</li></ul>
+  <ul class="drivers"><li>综合分从 29.5 大幅反弹至 46.8，脱离超卖区间，一周修复 +17.3 分</li><li>VIX 从 30.4 回落至 23.4，波动率维度从 49.7 跳升至 71.2，恐慌快速消化</li><li>信用利差 HY OAS 377bps 仍健康（<400bps），系统性风险未扩散</li><li>CTA 代理仍在 10 百分位极低位，趋势跟随者尚未回补，结构性空头仍压制</li><li>AI 全链条（半导体/光网络/Neocloud/存储）板块分数 <15，与 SPX 修复形成明显背离</li></ul>
   
 </section>
 
@@ -54,10 +53,10 @@
             <h3>1. 波动率</h3>
             <span class="dim-weight">权重 18%</span>
           </div>
-          <div class="dim-score score-info">50</div>
-          <div class="dim-bar"><div class="dim-bar-fill bar-info" style="width:49.7%"></div></div>
-          <ul class="dim-details"><li><span class="ind-name">VIX:</span> <span class="ind-val">30.44 → 58 (floor=16)</span></li><li><span class="ind-name">VXN:</span> <span class="ind-val">45.25 → 25</span></li><li><span class="ind-name">MOVE:</span> <span class="ind-val">106.31 → 67</span></li></ul>
-          
+          <div class="dim-score score-warning">71</div>
+          <div class="dim-bar"><div class="dim-bar-fill bar-warning" style="width:71.2%"></div></div>
+          <ul class="dim-details"><li><span class="ind-name">VIX:</span> <span class="ind-val">23.4 → 78 (floor=16)</span></li><li><span class="ind-name">VXN:</span> <span class="ind-val">33.34 → 56</span></li><li><span class="ind-name">MOVE:</span> <span class="ind-val">95.3 → 77</span></li></ul>
+          <p class="dim-highlight">💡 VIX 23.4、VXN 33.3 快速 normalize，但仍高于 Warsh regime 下的新基线（20），不要错把 23 当'低'。</p>
         </div>
         
         <div class="dim-card">
@@ -65,9 +64,9 @@
             <h3>2. 情绪调查</h3>
             <span class="dim-weight">权重 14%</span>
           </div>
-          <div class="dim-score score-success">21</div>
-          <div class="dim-bar"><div class="dim-bar-fill bar-success" style="width:21.1%"></div></div>
-          <ul class="dim-details"><li><span class="ind-name">F&G:</span> <span class="ind-val">10.4 → 10</span></li><li><span class="ind-name">AAII spread:</span> <span class="ind-val">-8.9% → 39</span></li></ul>
+          <div class="dim-score score-success">30</div>
+          <div class="dim-bar"><div class="dim-bar-fill bar-success" style="width:30.4%"></div></div>
+          <ul class="dim-details"><li><span class="ind-name">F&G:</span> <span class="ind-val">24.9 → 25</span></li><li><span class="ind-name">AAII spread:</span> <span class="ind-val">-8.3% → 40</span></li></ul>
           
         </div>
         
@@ -76,10 +75,10 @@
             <h3>3. SPX 广度</h3>
             <span class="dim-weight">权重 12%</span>
           </div>
-          <div class="dim-score score-success">20</div>
-          <div class="dim-bar"><div class="dim-bar-fill bar-success" style="width:20.1%"></div></div>
-          <ul class="dim-details"><li><span class="ind-name">SPX vs 200MA:</span> <span class="ind-val">-5.96% → 20</span></li><li><span class="ind-name">SPX vs 50MA:</span> <span class="ind-val">-9.37% → 0</span></li><li><span class="ind-name">RSP/SPY:</span> <span class="ind-val">0.3007</span></li></ul>
-          
+          <div class="dim-score score-info">41</div>
+          <div class="dim-bar"><div class="dim-bar-fill bar-info" style="width:40.7%"></div></div>
+          <ul class="dim-details"><li><span class="ind-name">SPX vs 200MA:</span> <span class="ind-val">-0.77% → 46</span></li><li><span class="ind-name">SPX vs 50MA:</span> <span class="ind-val">-3.93% → 25</span></li><li><span class="ind-name">RSP/SPY:</span> <span class="ind-val">0.2998</span></li></ul>
+          <p class="dim-highlight">💡 %>200MA 仅 -0.77（即接近 50%），RSP/SPY 中性，广度随价格同步修复但未超买。</p>
         </div>
         
         <div class="dim-card">
@@ -87,9 +86,9 @@
             <h3>4. 信用利差</h3>
             <span class="dim-weight">权重 14%</span>
           </div>
-          <div class="dim-score score-danger">82</div>
-          <div class="dim-bar"><div class="dim-bar-fill bar-danger" style="width:81.5%"></div></div>
-          <ul class="dim-details"><li><span class="ind-name">HY OAS:</span> <span class="ind-val">352bps → 81</span></li><li><span class="ind-name">IG OAS:</span> <span class="ind-val">94bps → 82</span></li></ul>
+          <div class="dim-score score-warning">77</div>
+          <div class="dim-bar"><div class="dim-bar-fill bar-warning" style="width:77.2%"></div></div>
+          <ul class="dim-details"><li><span class="ind-name">HY OAS:</span> <span class="ind-val">377bps → 77</span></li><li><span class="ind-name">IG OAS:</span> <span class="ind-val">99bps → 78</span></li></ul>
           
         </div>
         
@@ -98,9 +97,9 @@
             <h3>5. NDX 专项</h3>
             <span class="dim-weight">权重 12%</span>
           </div>
-          <div class="dim-score score-success">14</div>
-          <div class="dim-bar"><div class="dim-bar-fill bar-success" style="width:13.8%"></div></div>
-          <ul class="dim-details"><li><span class="ind-name">NDX vs 200MA:</span> <span class="ind-val">-10.84% → 5</span></li><li><span class="ind-name">NDX RSI14:</span> <span class="ind-val">31.3 → 11</span></li><li><span class="ind-name">NDX streak:</span> <span class="ind-val">-2 天 → 30</span></li><li><span class="ind-name">QQQ-SPY 单日动量:</span> <span class="ind-val">-2.03% → 16</span></li></ul>
+          <div class="dim-score score-info">44</div>
+          <div class="dim-bar"><div class="dim-bar-fill bar-info" style="width:43.6%"></div></div>
+          <ul class="dim-details"><li><span class="ind-name">NDX vs 200MA:</span> <span class="ind-val">-4.88% → 30</span></li><li><span class="ind-name">NDX RSI14:</span> <span class="ind-val">48.4 → 43</span></li><li><span class="ind-name">NDX streak:</span> <span class="ind-val">+1 天 → 45</span></li><li><span class="ind-name">QQQ-SPY 单日动量:</span> <span class="ind-val">+1.07% → 68</span></li></ul>
           
         </div>
         
@@ -109,10 +108,10 @@
             <h3>6. CTA / 量化</h3>
             <span class="dim-weight">权重 14%</span>
           </div>
-          <div class="dim-score score-success">0</div>
-          <div class="dim-bar"><div class="dim-bar-fill bar-success" style="width:0.0%"></div></div>
-          <ul class="dim-details"><li><span class="ind-name">CTA 仓位百分位（代理）:</span> <span class="ind-val">0 → 0</span></li></ul>
-          
+          <div class="dim-score score-success">10</div>
+          <div class="dim-bar"><div class="dim-bar-fill bar-success" style="width:10.0%"></div></div>
+          <ul class="dim-details"><li><span class="ind-name">CTA 仓位百分位（代理）:</span> <span class="ind-val">10 → 10</span></li></ul>
+          <p class="dim-highlight">💡 CTA 代理 10 百分位 + trend_score -2，趋势信号仍空头，一旦转正将带来强力买盘。</p>
         </div>
         
         <div class="dim-card">
@@ -120,10 +119,10 @@
             <h3>7. 价格动量</h3>
             <span class="dim-weight">权重 16%</span>
           </div>
-          <div class="dim-score score-success">14</div>
-          <div class="dim-bar"><div class="dim-bar-fill bar-success" style="width:13.6%"></div></div>
-          <ul class="dim-details"><li><span class="ind-name">SPX RSI14:</span> <span class="ind-val">29.2 → 8</span></li><li><span class="ind-name">SPX streak:</span> <span class="ind-val">-7 天 → 0</span></li><li><span class="ind-name">SPX vs 200MA:</span> <span class="ind-val">-5.96% → 13</span></li><li><span class="ind-name">SPX 30d 实际波动率:</span> <span class="ind-val">22.2%</span></li></ul>
-          
+          <div class="dim-score score-info">46</div>
+          <div class="dim-bar"><div class="dim-bar-fill bar-info" style="width:46.2%"></div></div>
+          <ul class="dim-details"><li><span class="ind-name">SPX RSI14:</span> <span class="ind-val">47.4 → 45</span></li><li><span class="ind-name">SPX streak:</span> <span class="ind-val">+1 天 → 47</span></li><li><span class="ind-name">SPX vs 200MA:</span> <span class="ind-val">-0.77% → 45</span></li><li><span class="ind-name">SPX 30d 实际波动率:</span> <span class="ind-val">27.1%</span></li></ul>
+          <p class="dim-highlight">💡 SPX RSI 47.4、连涨仅 1 天、距 200MA -0.77%，刚脱离超卖，尚未进入过热区。</p>
         </div>
         </div>
 </section>
@@ -131,50 +130,122 @@
 <section class="advice">
   <h2>💡 投资建议</h2>
   <table class="advice-table">
-    <tr><td class="advice-key">仓位</td><td>N/A</td></tr>
-    <tr><td class="advice-key">对冲</td><td>N/A</td></tr>
-    <tr><td class="advice-key">不要做</td><td>N/A</td></tr>
-    <tr><td class="advice-key">触发立场转换</td><td>N/A</td></tr>
+    <tr><td class="advice-key">仓位</td><td>维持满仓至 95%，允许在超卖板块（AI 半导体/光网络/Neocloud）适度加仓 2-3%</td></tr>
+    <tr><td class="advice-key">对冲</td><td>可逢 VIX 回落至 20 以下时买入 1-2 个月 SPX 25-delta put 作为尾部保护；不建议全面减仓</td></tr>
+    <tr><td class="advice-key">不要做</td><td>不要追高 healthcare/defense/homebuilders（估值 stretched + 温度⚠️）；不要在情绪 extreme fear 时砍 AI 持仓</td></tr>
+    <tr><td class="advice-key">触发立场转换</td><td>转积极：CTA 代理突破 25 百分位 或 AI 半导体分数回升至 30+；转防御：HY OAS 突破 420bps 或 VIX 重上 28</td></tr>
   </table>
 </section>
 
 <section class="watch">
   <h2>👀 未来 3-7 天观察</h2>
-  <ul class="watch-list"></ul>
+  <ul class="watch-list"><li>12/5 非农就业：Warsh regime 下单月数据冲击被放大</li><li>12/10 CPI：通胀若超预期将直接冲击刚修复的风险偏好</li><li>12/17 FOMC 决议：无前瞻指引，市场将完全依赖 SEP 和新闻发布会</li><li>NVDA/AVGO 等 AI 龙头能否在 12 月重新站上 50MA 决定 NDX 方向</li></ul>
 </section>
 
 <section class="verdict-section">
   <div class="verdict-box">
     <h2>最终决断</h2>
-    <p class="verdict-text">Claude 分析失败请检查 GitHub Actions 日志</p>
+    <p class="verdict-text">脱离超卖、信用护航，持仓不动并在 AI 深度超卖链条做战术加仓，拒绝在 F&G 25 时砍仓</p>
   </div>
 </section>
 
 
 <section class="sectors-section">
   <h2>📊 热门板块情绪 (31 个)</h2>
-  <p class="sector-rotation">🔄 <strong>板块轮动</strong>：N/A (Claude 分析失败)</p>
+  <p class="sector-rotation">🔄 <strong>板块轮动</strong>：防御/高股息（healthcare/utilities/financials）+GLP1 持续领涨，AI 全链条（半导体/光网/存储/Neocloud）集体深度超卖等待补涨，典型'恐慌 → 修复第一阶段'轮动</p>
   <div class="sector-grid">
-            <div class="sector-card sector-neutral_strong">
+            <div class="sector-card sector-strong">
               <div class="sector-header">
-                <span class="sector-emoji">⚪</span>
-                <span class="sector-score">63</span>
+                <span class="sector-emoji">🟡</span>
+                <span class="sector-score">77</span>
               </div>
               <div class="sector-name">医疗保健</div>
               <div class="sector-ticker">XLV</div>
-              <div class="sector-label">中性偏强</div>
-              <div class="sector-metrics">距200MA +10.2% · RSI 37 · 3M RS +11.1%</div>
+              <div class="sector-label">偏强/持有</div>
+              <div class="sector-metrics">距200MA +14.1% · RSI 49 · 3M RS +12.9%</div>
               
                 <div class="sector-temperature temp-warning">
                   ⚠️ 估值 stretched
-                  <div class="temp-details">PE 28.9x · z=+4.6</div>
+                  <div class="temp-details">PE 30.0x · z=+5.0</div>
                 </div>
                 
-              <div class="sector-comment">💭 中性偏强 (评分 62.6)</div>
+              <div class="sector-comment">💭 技术 77.2 偏强 + ⚠️估值 PE z=+5.0，防御性买盘推动但估值透支，持有勿加</div>
               
     <div class="sector-picks">
-      <div class="picks-label">⚪ 动量领涨</div>
-      <ul class="picks-list"><li><strong>LLY</strong> <span class="pick-detail">RSI 39 · MA200 +20.5% · 20d +5.8%</span></li><li><strong>MDT</strong> <span class="pick-detail">RSI 52 · MA200 +13.3% · 20d +4.8%</span></li><li><strong>JNJ</strong> <span class="pick-detail">RSI 50 · MA200 +7.8% · 20d +2.5%</span></li></ul>
+      <div class="picks-label">🔴 减仓候选</div>
+      <ul class="picks-list"><li><strong>LLY</strong> <span class="pick-detail">RSI 57 · MA200 +23.8% · 20d +1.4%</span></li><li><strong>JNJ</strong> <span class="pick-detail">RSI 49 · MA200 +9.5% · 20d +0.1%</span></li><li><strong>ABT</strong> <span class="pick-detail">RSI 44 · MA200 +6.7% · 20d +3.4%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-strong">
+              <div class="sector-header">
+                <span class="sector-emoji">🟡</span>
+                <span class="sector-score">76</span>
+              </div>
+              <div class="sector-name">GLP-1 减重药</div>
+              <div class="sector-ticker">LLY+NVO+VKTX</div>
+              <div class="sector-label">偏强/持有</div>
+              <div class="sector-metrics">距200MA +8.9% · RSI 60 · 3M RS -2.7%</div>
+              
+                <div class="sector-temperature temp-no_data">
+                  ❓ 数据不足
+                  
+                </div>
+                
+              <div class="sector-comment">💭 技术 75.9 + ❓无基本面数据，LLY/NVO 结构性赛道，趋势未破不动</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🔴 减仓候选</div>
+      <ul class="picks-list"><li><strong>LLY</strong> <span class="pick-detail">RSI 57 · MA200 +23.8% · 20d +1.4%</span></li><li><strong>VKTX</strong> <span class="pick-detail">RSI 64 · MA200 -2.2% · 20d +16.9%</span></li><li><strong>NVO</strong> <span class="pick-detail">RSI 54 · MA200 -3.8% · 20d +4.9%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-strong">
+              <div class="sector-header">
+                <span class="sector-emoji">🟡</span>
+                <span class="sector-score">68</span>
+              </div>
+              <div class="sector-name">房屋建造</div>
+              <div class="sector-ticker">XHB</div>
+              <div class="sector-label">偏强/持有</div>
+              <div class="sector-metrics">距200MA +0.5% · RSI 54 · 3M RS +5.3%</div>
+              
+                <div class="sector-temperature temp-warning">
+                  ⚠️ 估值 stretched
+                  <div class="temp-details">PE 19.1x · z=+2.7</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 68.1 + ⚠️PE z=+2.7，利率敏感品种博弈降息预期，追高风险/收益差</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🔴 减仓候选</div>
+      <ul class="picks-list"><li><strong>PHM</strong> <span class="pick-detail">RSI 53 · MA200 +8.5% · 20d +8.2%</span></li><li><strong>DHI</strong> <span class="pick-detail">RSI 57 · MA200 +6.6% · 20d +7.0%</span></li><li><strong>TOL</strong> <span class="pick-detail">RSI 53 · MA200 +7.2% · 20d +7.1%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-strong">
+              <div class="sector-header">
+                <span class="sector-emoji">🟡</span>
+                <span class="sector-score">65</span>
+              </div>
+              <div class="sector-name">网络安全</div>
+              <div class="sector-ticker">CIBR</div>
+              <div class="sector-label">偏强/持有</div>
+              <div class="sector-metrics">距200MA +14.1% · RSI 62 · 3M RS +8.2%</div>
+              
+                <div class="sector-temperature temp-fair">
+                  📈 估值合理
+                  <div class="temp-details">PE 28.0x · z=-1.1</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 65.4 + 📈估值合理（PE z=-1.1），少数'技术+估值'双优板块，可持有加仓</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🔴 减仓候选</div>
+      <ul class="picks-list"><li><strong>ZS</strong> <span class="pick-detail">RSI 73 · MA200 +42.6% · 20d -3.4%</span></li><li><strong>OKTA</strong> <span class="pick-detail">RSI 69 · MA200 +54.8% · 20d -6.5%</span></li><li><strong>PANW</strong> <span class="pick-detail">RSI 68 · MA200 +28.6% · 20d -3.6%</span></li></ul>
     </div>
     
             </div>
@@ -182,239 +253,191 @@
             <div class="sector-card sector-neutral_strong">
               <div class="sector-header">
                 <span class="sector-emoji">⚪</span>
-                <span class="sector-score">53</span>
+                <span class="sector-score">65</span>
+              </div>
+              <div class="sector-name">金融</div>
+              <div class="sector-ticker">XLF</div>
+              <div class="sector-label">中性偏强</div>
+              <div class="sector-metrics">距200MA +5.7% · RSI 50 · 3M RS +3.7%</div>
+              
+                <div class="sector-temperature temp-fair">
+                  📈 估值合理
+                  <div class="temp-details">PE 15.4x · z=+1.0</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 64.9 + 📈估值合理，信用利差未走阔支撑金融股，中性偏强持有</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">⚪ 动量领涨</div>
+      <ul class="picks-list"><li><strong>WFC</strong> <span class="pick-detail">RSI 44 · MA200 -0.8% · 20d -3.0%</span></li><li><strong>BAC</strong> <span class="pick-detail">RSI 48 · MA200 -10.1% · 20d -4.0%</span></li><li><strong>JPM</strong> <span class="pick-detail">RSI 41 · MA200 -0.7% · 20d -6.0%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-neutral_strong">
+              <div class="sector-header">
+                <span class="sector-emoji">⚪</span>
+                <span class="sector-score">65</span>
               </div>
               <div class="sector-name">公用事业</div>
               <div class="sector-ticker">XLU</div>
               <div class="sector-label">中性偏强</div>
-              <div class="sector-metrics">距200MA -3.7% · RSI 37 · 3M RS +8.4%</div>
+              <div class="sector-metrics">距200MA -1.4% · RSI 58 · 3M RS +7.7%</div>
               
                 <div class="sector-temperature temp-fair">
                   📈 估值合理
-                  <div class="temp-details">PE 17.6x · z=-0.2</div>
+                  <div class="temp-details">PE 18.0x · z=-0.0</div>
                 </div>
                 
-              <div class="sector-comment">💭 中性偏强 (评分 53.3)</div>
+              <div class="sector-comment">💭 技术 64.8 + 📈PE z=0，防御属性+AI 电力叙事双驱动，持有</div>
               
     <div class="sector-picks">
       <div class="picks-label">⚪ 动量领涨</div>
-      <ul class="picks-list"><li><strong>DUK</strong> <span class="pick-detail">RSI 55 · MA200 +3.8% · 20d +3.8%</span></li><li><strong>NEE</strong> <span class="pick-detail">RSI 43 · MA200 -4.4% · 20d +1.6%</span></li><li><strong>SO</strong> <span class="pick-detail">RSI 43 · MA200 +0.4% · 20d +0.3%</span></li></ul>
+      <ul class="picks-list"><li><strong>DUK</strong> <span class="pick-detail">RSI 72 · MA200 +5.4% · 20d +4.8%</span></li><li><strong>NEE</strong> <span class="pick-detail">RSI 36 · MA200 -2.5% · 20d +3.4%</span></li><li><strong>SO</strong> <span class="pick-detail">RSI 63 · MA200 +2.4% · 20d +2.2%</span></li></ul>
     </div>
     
             </div>
             
-            <div class="sector-card sector-weak">
+            <div class="sector-card sector-neutral_strong">
               <div class="sector-header">
-                <span class="sector-emoji">🔵</span>
-                <span class="sector-score">48</span>
-              </div>
-              <div class="sector-name">金融</div>
-              <div class="sector-ticker">XLF</div>
-              <div class="sector-label">偏弱/值得观察</div>
-              <div class="sector-metrics">距200MA +1.0% · RSI 36 · 3M RS +3.4%</div>
-              
-                <div class="sector-temperature temp-fair">
-                  📈 估值合理
-                  <div class="temp-details">PE 14.7x · z=+0.7</div>
-                </div>
-                
-              <div class="sector-comment">💭 偏弱/值得观察 (评分 47.5)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">⚪ 动量领涨</div>
-      <ul class="picks-list"><li><strong>WFC</strong> <span class="pick-detail">RSI 26 · MA200 -5.5% · 20d -4.6%</span></li><li><strong>JPM</strong> <span class="pick-detail">RSI 32 · MA200 -4.5% · 20d -6.3%</span></li><li><strong>BAC</strong> <span class="pick-detail">RSI 38 · MA200 -14.0% · 20d -7.0%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-weak">
-              <div class="sector-header">
-                <span class="sector-emoji">🔵</span>
-                <span class="sector-score">47</span>
-              </div>
-              <div class="sector-name">网络安全</div>
-              <div class="sector-ticker">CIBR</div>
-              <div class="sector-label">偏弱/值得观察</div>
-              <div class="sector-metrics">距200MA +7.5% · RSI 40 · 3M RS +11.9%</div>
-              
-                <div class="sector-temperature temp-fair">
-                  📈 估值合理
-                  <div class="temp-details">PE 26.2x · z=-1.4</div>
-                </div>
-                
-              <div class="sector-comment">💭 偏弱/值得观察 (评分 47.1)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">⚪ 动量领涨</div>
-      <ul class="picks-list"><li><strong>S</strong> <span class="pick-detail">RSI 49 · MA200 +25.3% · 20d -4.5%</span></li><li><strong>PANW</strong> <span class="pick-detail">RSI 47 · MA200 +22.0% · 20d -9.8%</span></li><li><strong>OKTA</strong> <span class="pick-detail">RSI 53 · MA200 +45.4% · 20d -10.1%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-weak">
-              <div class="sector-header">
-                <span class="sector-emoji">🔵</span>
-                <span class="sector-score">42</span>
-              </div>
-              <div class="sector-name">房屋建造</div>
-              <div class="sector-ticker">XHB</div>
-              <div class="sector-label">偏弱/值得观察</div>
-              <div class="sector-metrics">距200MA -7.5% · RSI 37 · 3M RS +0.5%</div>
-              
-                <div class="sector-temperature temp-warning">
-                  ⚠️ 估值 stretched
-                  <div class="temp-details">PE 17.7x · z=+2.2</div>
-                </div>
-                
-              <div class="sector-comment">💭 偏弱/值得观察 (评分 41.7)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">⚪ 动量领涨</div>
-      <ul class="picks-list"><li><strong>PHM</strong> <span class="pick-detail">RSI 41 · MA200 +0.5% · 20d +2.9%</span></li><li><strong>TOL</strong> <span class="pick-detail">RSI 36 · MA200 -1.6% · 20d +1.5%</span></li><li><strong>DHI</strong> <span class="pick-detail">RSI 42 · MA200 -1.2% · 20d -1.4%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-weak">
-              <div class="sector-header">
-                <span class="sector-emoji">🔵</span>
-                <span class="sector-score">40</span>
-              </div>
-              <div class="sector-name">GLP-1 减重药</div>
-              <div class="sector-ticker">LLY+NVO+VKTX</div>
-              <div class="sector-label">偏弱/值得观察</div>
-              <div class="sector-metrics">距200MA -0.8% · RSI 40 · 3M RS -10.1%</div>
-              
-                <div class="sector-temperature temp-no_data">
-                  ❓ 数据不足
-                  
-                </div>
-                
-              <div class="sector-comment">💭 偏弱/值得观察 (评分 39.8)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">⚪ 动量领涨</div>
-      <ul class="picks-list"><li><strong>LLY</strong> <span class="pick-detail">RSI 39 · MA200 +20.5% · 20d +5.8%</span></li><li><strong>VKTX</strong> <span class="pick-detail">RSI 43 · MA200 -22.8% · 20d +1.5%</span></li><li><strong>NVO</strong> <span class="pick-detail">RSI 39 · MA200 -11.8% · 20d -3.1%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-weak">
-              <div class="sector-header">
-                <span class="sector-emoji">🔵</span>
-                <span class="sector-score">35</span>
-              </div>
-              <div class="sector-name">商用航空</div>
-              <div class="sector-ticker">BA+RTX+TDG+HEI</div>
-              <div class="sector-label">偏弱/值得观察</div>
-              <div class="sector-metrics">距200MA -8.3% · RSI 29 · 3M RS -2.5%</div>
-              
-                <div class="sector-temperature temp-danger">
-                  🚨 估值+EPS 双背离
-                  <div class="temp-details">PE 135.7x · z=+23.1 · EPS rev -71.5% · PEG 0.4</div>
-                </div>
-                
-              <div class="sector-comment">💭 偏弱/值得观察 (评分 35.4)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">⚪ 动量领涨</div>
-      <ul class="picks-list"><li><strong>HEI</strong> <span class="pick-detail">RSI 38 · MA200 +1.2% · 20d +8.6%</span></li><li><strong>TDG</strong> <span class="pick-detail">RSI 32 · MA200 -7.4% · 20d +1.5%</span></li><li><strong>RTX</strong> <span class="pick-detail">RSI 36 · MA200 -2.6% · 20d -0.4%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢</span>
-                <span class="sector-score">34</span>
-              </div>
-              <div class="sector-name">传统能源</div>
-              <div class="sector-ticker">XLE</div>
-              <div class="sector-label">超卖/抄底候选</div>
-              <div class="sector-metrics">距200MA +1.3% · RSI 25 · 3M RS +5.5%</div>
-              
-                <div class="sector-temperature temp-fair">
-                  📈 估值合理
-                  <div class="temp-details">PE 15.1x · z=+0.6</div>
-                </div>
-                
-              <div class="sector-comment">💭 超卖/抄底候选 (评分 33.9)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>SLB</strong> <span class="pick-detail">RSI 22 · MA200 -11.0% · 20d -13.5%</span></li><li><strong>XOM</strong> <span class="pick-detail">RSI 23 · MA200 +2.0% · 20d -12.7%</span></li><li><strong>CVX</strong> <span class="pick-detail">RSI 27 · MA200 +6.0% · 20d -10.7%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢</span>
-                <span class="sector-score">34</span>
+                <span class="sector-emoji">⚪</span>
+                <span class="sector-score">64</span>
               </div>
               <div class="sector-name">国防</div>
               <div class="sector-ticker">LMT+RTX+GD+NOC+PLTR</div>
-              <div class="sector-label">超卖/抄底候选</div>
-              <div class="sector-metrics">距200MA -4.0% · RSI 27 · 3M RS +1.5%</div>
+              <div class="sector-label">中性偏强</div>
+              <div class="sector-metrics">距200MA +3.7% · RSI 63 · 3M RS +3.8%</div>
               
                 <div class="sector-temperature temp-warning">
                   ⚠️ 估值 stretched
-                  <div class="temp-details">PE 36.9x · z=+3.7 · EPS rev +2.5% · PEG 1.3</div>
+                  <div class="temp-details">PE 43.2x · z=+5.3 · EPS rev +2.5% · PEG 1.5</div>
                 </div>
                 
-              <div class="sector-comment">💭 超卖/抄底候选 (评分 33.7)</div>
+              <div class="sector-comment">💭 技术 64.5 + ⚠️PE z=+5.3 但 EPS +2.5%，基本面跟上但估值极致，PLTR 持仓注意 trim</div>
               
     <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>PLTR</strong> <span class="pick-detail">RSI 25 · MA200 -6.8% · 20d -27.1%</span></li><li><strong>GD</strong> <span class="pick-detail">RSI 24 · MA200 -3.8% · 20d -2.2%</span></li><li><strong>NOC</strong> <span class="pick-detail">RSI 38 · MA200 -8.0% · 20d -3.1%</span></li></ul>
+      <div class="picks-label">⚪ 动量领涨</div>
+      <ul class="picks-list"><li><strong>NOC</strong> <span class="pick-detail">RSI 71 · MA200 -2.9% · 20d -0.2%</span></li><li><strong>RTX</strong> <span class="pick-detail">RSI 62 · MA200 +1.7% · 20d -0.5%</span></li><li><strong>GD</strong> <span class="pick-detail">RSI 58 · MA200 +2.4% · 20d -2.0%</span></li></ul>
     </div>
     
             </div>
             
-            <div class="sector-card sector-oversold">
+            <div class="sector-card sector-neutral_strong">
               <div class="sector-header">
-                <span class="sector-emoji">🟢</span>
-                <span class="sector-score">28</span>
+                <span class="sector-emoji">⚪</span>
+                <span class="sector-score">57</span>
+              </div>
+              <div class="sector-name">商用航空</div>
+              <div class="sector-ticker">BA+RTX+TDG+HEI</div>
+              <div class="sector-label">中性偏强</div>
+              <div class="sector-metrics">距200MA -3.1% · RSI 53 · 3M RS -0.9%</div>
+              
+                <div class="sector-temperature temp-danger">
+                  🚨 估值+EPS 双背离
+                  <div class="temp-details">PE 148.4x · z=+25.7 · EPS rev -72.0% · PEG 0.4</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 56.8 + 🚨双背离（PE z=+25.7、EPS -72%），1999 末期模式，绝对避开</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">⚪ 动量领涨</div>
+      <ul class="picks-list"><li><strong>HEI</strong> <span class="pick-detail">RSI 57 · MA200 +7.4% · 20d +5.1%</span></li><li><strong>TDG</strong> <span class="pick-detail">RSI 46 · MA200 -2.7% · 20d -0.1%</span></li><li><strong>RTX</strong> <span class="pick-detail">RSI 62 · MA200 +1.7% · 20d -0.5%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-weak">
+              <div class="sector-header">
+                <span class="sector-emoji">🔵</span>
+                <span class="sector-score">50</span>
               </div>
               <div class="sector-name">工业</div>
               <div class="sector-ticker">XLI</div>
-              <div class="sector-label">超卖/抄底候选</div>
-              <div class="sector-metrics">距200MA -9.8% · RSI 30 · 3M RS -3.0%</div>
+              <div class="sector-label">偏弱/值得观察</div>
+              <div class="sector-metrics">距200MA -4.4% · RSI 54 · 3M RS -1.2%</div>
               
                 <div class="sector-temperature temp-warning">
                   ⚠️ 估值 stretched
-                  <div class="temp-details">PE 25.1x · z=+2.8</div>
+                  <div class="temp-details">PE 26.6x · z=+3.4</div>
                 </div>
                 
-              <div class="sector-comment">💭 超卖/抄底候选 (评分 27.8)</div>
+              <div class="sector-comment">💭 技术 49.5 + ⚠️PE z=+3.4，中性偏弱叠加估值透支，无吸引力</div>
               
     <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>BA</strong> <span class="pick-detail">RSI 20 · MA200 -26.3% · 20d -17.2%</span></li><li><strong>CAT</strong> <span class="pick-detail">RSI 30 · MA200 -36.5% · 20d -25.7%</span></li><li><strong>HON</strong> <span class="pick-detail">RSI 40 · MA200 -7.5% · 20d -3.9%</span></li></ul>
+      <div class="picks-label">⚪ 动量领涨</div>
+      <ul class="picks-list"><li><strong>GE</strong> <span class="pick-detail">RSI 50 · MA200 -0.1% · 20d +3.5%</span></li><li><strong>HON</strong> <span class="pick-detail">RSI 58 · MA200 -0.3% · 20d +2.9%</span></li><li><strong>DE</strong> <span class="pick-detail">RSI 46 · MA200 +6.2% · 20d -0.9%</span></li></ul>
     </div>
     
             </div>
             
-            <div class="sector-card sector-oversold">
+            <div class="sector-card sector-weak">
               <div class="sector-header">
-                <span class="sector-emoji">🟢</span>
-                <span class="sector-score">27</span>
+                <span class="sector-emoji">🔵</span>
+                <span class="sector-score">45</span>
+              </div>
+              <div class="sector-name">传统能源</div>
+              <div class="sector-ticker">XLE</div>
+              <div class="sector-label">偏弱/值得观察</div>
+              <div class="sector-metrics">距200MA +3.0% · RSI 50 · 3M RS +3.7%</div>
+              
+                <div class="sector-temperature temp-fair">
+                  📈 估值合理
+                  <div class="temp-details">PE 15.4x · z=+0.7</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 45.0 + 📈估值合理，等 OPEC+ 决议和油价方向，观望</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">⚪ 动量领涨</div>
+      <ul class="picks-list"><li><strong>SLB</strong> <span class="pick-detail">RSI 49 · MA200 -3.6% · 20d -7.8%</span></li><li><strong>CVX</strong> <span class="pick-detail">RSI 50 · MA200 +7.8% · 20d -8.2%</span></li><li><strong>EOG</strong> <span class="pick-detail">RSI 53 · MA200 +5.5% · 20d -8.3%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-weak">
+              <div class="sector-header">
+                <span class="sector-emoji">🔵</span>
+                <span class="sector-score">41</span>
+              </div>
+              <div class="sector-name">软件 SaaS</div>
+              <div class="sector-ticker">IGV</div>
+              <div class="sector-label">偏弱/值得观察</div>
+              <div class="sector-metrics">距200MA +3.0% · RSI 47 · 3M RS -1.8%</div>
+              
+                <div class="sector-temperature temp-fair">
+                  📈 估值合理
+                  <div class="temp-details">PE 28.8x · z=-0.5</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 41.1 + 📈估值合理（PE z=-0.5），超卖未极致，NOW/SNOW 核心仓位可持</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">⚪ 动量领涨</div>
+      <ul class="picks-list"><li><strong>CRM</strong> <span class="pick-detail">RSI 38 · MA200 +0.2% · 20d -14.2%</span></li><li><strong>NOW</strong> <span class="pick-detail">RSI 35 · MA200 -17.9% · 20d -15.4%</span></li><li><strong>SNOW</strong> <span class="pick-detail">RSI 50 · MA200 +11.6% · 20d -16.3%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-weak">
+              <div class="sector-header">
+                <span class="sector-emoji">🔵</span>
+                <span class="sector-score">39</span>
               </div>
               <div class="sector-name">AI 电力</div>
               <div class="sector-ticker">CEG+TLN+VST</div>
-              <div class="sector-label">超卖/抄底候选</div>
-              <div class="sector-metrics">距200MA -14.1% · RSI 44 · 3M RS +3.5%</div>
+              <div class="sector-label">偏弱/值得观察</div>
+              <div class="sector-metrics">距200MA -9.3% · RSI 51 · 3M RS +4.6%</div>
               
                 <div class="sector-temperature temp-no_data">
                   ❓ 数据不足
                   
                 </div>
                 
-              <div class="sector-comment">💭 超卖/抄底候选 (评分 26.8)</div>
+              <div class="sector-comment">💭 技术 38.6 + ❓无估值，CEG 核心持仓 8.9%，距 200MA -9.3%，战术加仓窗口</div>
               
     <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>VST</strong> <span class="pick-detail">RSI 38 · MA200 -23.8% · 20d -17.8%</span></li><li><strong>CEG</strong> <span class="pick-detail">RSI 43 · MA200 -14.7% · 20d -6.3%</span></li><li><strong>TLN</strong> <span class="pick-detail">RSI 50 · MA200 -4.7% · 20d +1.5%</span></li></ul>
+      <div class="picks-label">⚪ 动量领涨</div>
+      <ul class="picks-list"><li><strong>TLN</strong> <span class="pick-detail">RSI 56 · MA200 +3.0% · 20d +3.1%</span></li><li><strong>CEG</strong> <span class="pick-detail">RSI 45 · MA200 -14.3% · 20d -10.0%</span></li><li><strong>VST</strong> <span class="pick-detail">RSI 48 · MA200 -18.6% · 20d -13.0%</span></li></ul>
     </div>
     
             </div>
@@ -422,47 +445,71 @@
             <div class="sector-card sector-oversold">
               <div class="sector-header">
                 <span class="sector-emoji">🟢</span>
-                <span class="sector-score">26</span>
-              </div>
-              <div class="sector-name">软件 SaaS</div>
-              <div class="sector-ticker">IGV</div>
-              <div class="sector-label">超卖/抄底候选</div>
-              <div class="sector-metrics">距200MA -2.9% · RSI 29 · 3M RS +3.3%</div>
-              
-                <div class="sector-temperature temp-fair">
-                  📈 估值合理
-                  <div class="temp-details">PE 27.0x · z=-0.7</div>
-                </div>
-                
-              <div class="sector-comment">💭 超卖/抄底候选 (评分 25.9)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>DDOG</strong> <span class="pick-detail">RSI 19 · MA200 -22.3% · 20d -41.6%</span></li><li><strong>NOW</strong> <span class="pick-detail">RSI 24 · MA200 -22.6% · 20d -44.9%</span></li><li><strong>MDB</strong> <span class="pick-detail">RSI 34 · MA200 -14.2% · 20d -23.0%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢</span>
-                <span class="sector-score">24</span>
+                <span class="sector-score">32</span>
               </div>
               <div class="sector-name">Medicare Advantage</div>
               <div class="sector-ticker">HUM+UNH+CVS+CI+ELV</div>
               <div class="sector-label">超卖/抄底候选</div>
-              <div class="sector-metrics">距200MA +1.2% · RSI 35 · 3M RS -7.9%</div>
+              <div class="sector-metrics">距200MA +2.7% · RSI 38 · 3M RS -11.2%</div>
               
                 <div class="sector-temperature temp-fair">
                   📈 估值合理
-                  <div class="temp-details">PE 14.5x · z=-0.4 · EPS rev +4.6% · PEG 0.9</div>
+                  <div class="temp-details">PE 15.0x · z=-0.2 · EPS rev +4.4% · PEG 0.9</div>
                 </div>
                 
-              <div class="sector-comment">💭 超卖/抄底候选 (评分 24.5)</div>
+              <div class="sector-comment">💭 技术 32.4 + 📈PEG 0.93 + EPS +4.4%，基本面优估值便宜，建议平掉 HUM 空头</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>UNH</strong> <span class="pick-detail">RSI 28 · MA200 -7.8% · 20d -18.7%</span></li><li><strong>CVS</strong> <span class="pick-detail">RSI 39 · MA200 -9.5% · 20d -13.5%</span></li><li><strong>CI</strong> <span class="pick-detail">RSI 33 · MA200 -4.3% · 20d -11.7%</span></li></ul>
+      <ul class="picks-list"><li><strong>UNH</strong> <span class="pick-detail">RSI 34 · MA200 -5.0% · 20d -14.5%</span></li><li><strong>CI</strong> <span class="pick-detail">RSI 32 · MA200 -3.7% · 20d -8.8%</span></li><li><strong>CVS</strong> <span class="pick-detail">RSI 47 · MA200 -7.6% · 20d -8.6%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-oversold">
+              <div class="sector-header">
+                <span class="sector-emoji">🟢</span>
+                <span class="sector-score">23</span>
+              </div>
+              <div class="sector-name">中概互联</div>
+              <div class="sector-ticker">KWEB</div>
+              <div class="sector-label">超卖/抄底候选</div>
+              <div class="sector-metrics">距200MA -17.5% · RSI 27 · 3M RS -10.7%</div>
+              
+                <div class="sector-temperature temp-fair">
+                  📈 估值合理
+                  <div class="temp-details">PE 12.2x · z=+0.1</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 23.1 + 📈PE 12.2x 估值合理，距 200MA -17.5% 深度超卖，小仓位抄底候选</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🟢 买入候选</div>
+      <ul class="picks-list"><li><strong>BIDU</strong> <span class="pick-detail">RSI 15 · MA200 -40.7% · 20d -19.3%</span></li><li><strong>BABA</strong> <span class="pick-detail">RSI 25 · MA200 -24.8% · 20d -9.9%</span></li><li><strong>NTES</strong> <span class="pick-detail">RSI 24 · MA200 -10.9% · 20d -4.7%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-oversold">
+              <div class="sector-header">
+                <span class="sector-emoji">🟢</span>
+                <span class="sector-score">21</span>
+              </div>
+              <div class="sector-name">大型科技</div>
+              <div class="sector-ticker">XLK</div>
+              <div class="sector-label">超卖/抄底候选</div>
+              <div class="sector-metrics">距200MA -6.7% · RSI 46 · 3M RS -8.4%</div>
+              
+                <div class="sector-temperature temp-fair">
+                  📈 估值合理
+                  <div class="temp-details">PE 28.2x · z=+0.5</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 21.2 + 📈估值合理，核心敞口 18.6% 本周跑输但 asymmetric 补涨候选，坚定持有</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🟢 买入候选</div>
+      <ul class="picks-list"><li><strong>NVDA</strong> <span class="pick-detail">RSI 36 · MA200 -25.8% · 20d -29.6%</span></li><li><strong>GOOGL</strong> <span class="pick-detail">RSI 44 · MA200 -18.2% · 20d -3.1%</span></li><li><strong>META</strong> <span class="pick-detail">RSI 54 · MA200 +0.3% · 20d +0.7%</span></li></ul>
     </div>
     
             </div>
@@ -475,18 +522,18 @@
               <div class="sector-name">AI 电力设备</div>
               <div class="sector-ticker">ETN+PWR+VICOR+AEIS</div>
               <div class="sector-label">超卖/抄底候选</div>
-              <div class="sector-metrics">距200MA -24.3% · RSI 40 · 3M RS -11.4%</div>
+              <div class="sector-metrics">距200MA -19.7% · RSI 53 · 3M RS -9.9%</div>
               
                 <div class="sector-temperature temp-no_data">
                   ❓ 数据不足
                   
                 </div>
                 
-              <div class="sector-comment">💭 超卖/抄底候选 (评分 17.9)</div>
+              <div class="sector-comment">💭 技术 17.8 + ❓无基本面，距 200MA -19.7%，ETN/PWR 结构赛道超卖，关注</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>ETN</strong> <span class="pick-detail">RSI 35 · MA200 -21.6% · 20d -15.0%</span></li><li><strong>AEIS</strong> <span class="pick-detail">RSI 42 · MA200 -37.7% · 20d -12.2%</span></li><li><strong>PWR</strong> <span class="pick-detail">RSI 42 · MA200 -12.0% · 20d +2.3%</span></li></ul>
+      <ul class="picks-list"><li><strong>ETN</strong> <span class="pick-detail">RSI 44 · MA200 -17.7% · 20d -17.2%</span></li><li><strong>AEIS</strong> <span class="pick-detail">RSI 54 · MA200 -31.8% · 20d -13.7%</span></li><li><strong>PWR</strong> <span class="pick-detail">RSI 57 · MA200 -8.8% · 20d -8.6%</span></li></ul>
     </div>
     
             </div>
@@ -494,23 +541,23 @@
             <div class="sector-card sector-extreme_oversold">
               <div class="sector-header">
                 <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">12</span>
+                <span class="sector-score">14</span>
               </div>
-              <div class="sector-name">自动驾驶/机器人</div>
-              <div class="sector-ticker">TSLA+UBER+MBLY+AMBA+SYM</div>
+              <div class="sector-name">数据中心冷却</div>
+              <div class="sector-ticker">VRT+MOD</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -22.1% · RSI 31 · 3M RS -7.7%</div>
+              <div class="sector-metrics">距200MA -33.7% · RSI 60 · 3M RS -20.8%</div>
               
-                <div class="sector-temperature temp-danger">
-                  🚨 估值+EPS 双背离
-                  <div class="temp-details">PE 93.0x · z=+4.4 · EPS rev -4.0% · PEG 2.7</div>
+                <div class="sector-temperature temp-no_data">
+                  ❓ 数据不足
+                  
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 11.7)</div>
+              <div class="sector-comment">💭 技术 13.7 + ❓无基本面，VRT 距 200MA -33%，持仓 4.6%，设 stop 但不砍</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>SYM</strong> <span class="pick-detail">RSI 28 · MA200 -32.9% · 20d -20.8%</span></li><li><strong>MBLY</strong> <span class="pick-detail">RSI 31 · MA200 -44.3% · 20d -30.1%</span></li><li><strong>AMBA</strong> <span class="pick-detail">RSI 38 · MA200 -20.8% · 20d -20.2%</span></li></ul>
+      <ul class="picks-list"><li><strong>VRT</strong> <span class="pick-detail">RSI 48 · MA200 -34.0% · 20d -27.3%</span></li><li><strong>MOD</strong> <span class="pick-detail">RSI 72 · MA200 -33.2% · 20d +1.5%</span></li></ul>
     </div>
     
             </div>
@@ -520,21 +567,69 @@
                 <span class="sector-emoji">🟢🟢</span>
                 <span class="sector-score">11</span>
               </div>
-              <div class="sector-name">中概互联</div>
-              <div class="sector-ticker">KWEB</div>
+              <div class="sector-name">半导体设备</div>
+              <div class="sector-ticker">SOXX</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -23.5% · RSI 28 · 3M RS -11.4%</div>
+              <div class="sector-metrics">距200MA -16.9% · RSI 49 · 3M RS -15.6%</div>
               
                 <div class="sector-temperature temp-fair">
                   📈 估值合理
-                  <div class="temp-details">PE 11.4x · z=-0.1</div>
+                  <div class="temp-details">PE 28.4x · z=+1.4</div>
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 11.2)</div>
+              <div class="sector-comment">💭 技术 11.0 + 📈PE z=+1.4，深度超卖+估值不贵，AI 资本开支延续则是底部</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>BIDU</strong> <span class="pick-detail">RSI 23 · MA200 -43.0% · 20d -19.8%</span></li><li><strong>BABA</strong> <span class="pick-detail">RSI 24 · MA200 -32.9% · 20d -18.6%</span></li><li><strong>NTES</strong> <span class="pick-detail">RSI 33 · MA200 -16.9% · 20d -15.8%</span></li></ul>
+      <ul class="picks-list"><li><strong>ASML</strong> <span class="pick-detail">RSI 42 · MA200 -17.1% · 20d -20.9%</span></li><li><strong>LRCX</strong> <span class="pick-detail">RSI 47 · MA200 -31.8% · 20d -24.2%</span></li><li><strong>AMAT</strong> <span class="pick-detail">RSI 48 · MA200 -28.0% · 20d -23.6%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-extreme_oversold">
+              <div class="sector-header">
+                <span class="sector-emoji">🟢🟢</span>
+                <span class="sector-score">11</span>
+              </div>
+              <div class="sector-name">AI 半导体</div>
+              <div class="sector-ticker">SMH</div>
+              <div class="sector-label">严重超卖</div>
+              <div class="sector-metrics">距200MA -16.3% · RSI 46 · 3M RS -15.1%</div>
+              
+                <div class="sector-temperature temp-fair">
+                  📈 估值合理
+                  <div class="temp-details">PE 23.8x · z=-0.1</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 10.8 + 📈PE z=-0.15，NVDA/AVGO 估值已回归合理，极端超卖+敞口 12.9% 不动</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🟢 买入候选</div>
+      <ul class="picks-list"><li><strong>NVDA</strong> <span class="pick-detail">RSI 36 · MA200 -25.8% · 20d -29.6%</span></li><li><strong>MRVL</strong> <span class="pick-detail">RSI 50 · MA200 -25.9% · 20d -35.6%</span></li><li><strong>TSM</strong> <span class="pick-detail">RSI 45 · MA200 -12.4% · 20d -18.2%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-extreme_oversold">
+              <div class="sector-header">
+                <span class="sector-emoji">🟢🟢</span>
+                <span class="sector-score">11</span>
+              </div>
+              <div class="sector-name">自动驾驶/机器人</div>
+              <div class="sector-ticker">TSLA+UBER+MBLY+AMBA+SYM</div>
+              <div class="sector-label">严重超卖</div>
+              <div class="sector-metrics">距200MA -20.8% · RSI 39 · 3M RS -11.5%</div>
+              
+                <div class="sector-temperature temp-danger">
+                  🚨 估值+EPS 双背离
+                  <div class="temp-details">PE 106.4x · z=+5.5 · EPS rev -3.9% · PEG 3.1</div>
+                </div>
+                
+              <div class="sector-comment">💭 技术 10.8 + 🚨双背离（TSLA PE z=+5.5、EPS -3.9%），超卖但基本面恶化，不加</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🟢 买入候选</div>
+      <ul class="picks-list"><li><strong>MBLY</strong> <span class="pick-detail">RSI 23 · MA200 -44.8% · 20d -30.1%</span></li><li><strong>AMBA</strong> <span class="pick-detail">RSI 26 · MA200 -47.0% · 20d -45.4%</span></li><li><strong>SYM</strong> <span class="pick-detail">RSI 56 · MA200 -15.6% · 20d +3.5%</span></li></ul>
     </div>
     
             </div>
@@ -544,21 +639,21 @@
                 <span class="sector-emoji">🟢🟢</span>
                 <span class="sector-score">10</span>
               </div>
-              <div class="sector-name">数据中心冷却</div>
-              <div class="sector-ticker">VRT+MOD</div>
+              <div class="sector-name">光互连/网络</div>
+              <div class="sector-ticker">COHR+LITE+CIEN+ANET+CRDO</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -40.0% · RSI 40 · 3M RS -24.7%</div>
+              <div class="sector-metrics">距200MA -30.2% · RSI 51 · 3M RS -28.8%</div>
               
                 <div class="sector-temperature temp-no_data">
                   ❓ 数据不足
                   
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 10.1)</div>
+              <div class="sector-comment">💭 技术 10.0 + ❓无基本面，RS_3m -28.8 极端杀估值，ANET/COHR 等待 trend 翻正</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>VRT</strong> <span class="pick-detail">RSI 33 · MA200 -38.8% · 20d -14.4%</span></li><li><strong>MOD</strong> <span class="pick-detail">RSI 51 · MA200 -41.4% · 20d -6.5%</span></li></ul>
+      <ul class="picks-list"><li><strong>LITE</strong> <span class="pick-detail">RSI 48 · MA200 -36.8% · 20d -44.0%</span></li><li><strong>CRDO</strong> <span class="pick-detail">RSI 48 · MA200 -36.1% · 20d -30.1%</span></li><li><strong>CIEN</strong> <span class="pick-detail">RSI 53 · MA200 -36.8% · 20d -26.6%</span></li></ul>
     </div>
     
             </div>
@@ -566,23 +661,95 @@
             <div class="sector-card sector-extreme_oversold">
               <div class="sector-header">
                 <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">8</span>
+                <span class="sector-score">9</span>
               </div>
-              <div class="sector-name">大型科技</div>
-              <div class="sector-ticker">XLK</div>
+              <div class="sector-name">数据中心自部署电力</div>
+              <div class="sector-ticker">FLNC+FCEL+BE+GEV</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -13.0% · RSI 29 · 3M RS -7.6%</div>
+              <div class="sector-metrics">距200MA -35.8% · RSI 44 · 3M RS -30.7%</div>
               
-                <div class="sector-temperature temp-fair">
-                  📈 估值合理
-                  <div class="temp-details">PE 26.3x · z=+0.1</div>
+                <div class="sector-temperature temp-no_data">
+                  ❓ 数据不足
+                  
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 8.2)</div>
+              <div class="sector-comment">💭 技术 9.1 + ❓无基本面，GEV/BE 距 200MA -36%，题材股观望</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>NVDA</strong> <span class="pick-detail">RSI 14 · MA200 -38.3% · 20d -40.5%</span></li><li><strong>GOOGL</strong> <span class="pick-detail">RSI 40 · MA200 -21.3% · 20d -17.1%</span></li><li><strong>META</strong> <span class="pick-detail">RSI 39 · MA200 -10.8% · 20d -12.7%</span></li></ul>
+      <ul class="picks-list"><li><strong>FCEL</strong> <span class="pick-detail">RSI 39 · MA200 -46.7% · 20d -34.3%</span></li><li><strong>GEV</strong> <span class="pick-detail">RSI 45 · MA200 -22.6% · 20d -17.2%</span></li><li><strong>BE</strong> <span class="pick-detail">RSI 47 · MA200 -27.2% · 20d -26.7%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-extreme_oversold">
+              <div class="sector-header">
+                <span class="sector-emoji">🟢🟢</span>
+                <span class="sector-score">9</span>
+              </div>
+              <div class="sector-name">商业航天</div>
+              <div class="sector-ticker">RKLB+ASTS+RDW</div>
+              <div class="sector-label">严重超卖</div>
+              <div class="sector-metrics">距200MA -43.6% · RSI 44 · 3M RS -32.2%</div>
+              
+                <div class="sector-temperature temp-no_data">
+                  ❓ 数据不足
+                  
+                </div>
+                
+              <div class="sector-comment">💭 技术 8.9 + ❓无基本面，RKLB/ASTS 距 200MA -44%，持仓 10.3% 承压，坚定持有但勿追加</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🟢 买入候选</div>
+      <ul class="picks-list"><li><strong>ASTS</strong> <span class="pick-detail">RSI 41 · MA200 -61.7% · 20d -37.7%</span></li><li><strong>RDW</strong> <span class="pick-detail">RSI 43 · MA200 -39.9% · 20d -29.8%</span></li><li><strong>RKLB</strong> <span class="pick-detail">RSI 48 · MA200 -34.1% · 20d -13.9%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-extreme_oversold">
+              <div class="sector-header">
+                <span class="sector-emoji">🟢🟢</span>
+                <span class="sector-score">7</span>
+              </div>
+              <div class="sector-name">无人机</div>
+              <div class="sector-ticker">AVAV+KTOS</div>
+              <div class="sector-label">严重超卖</div>
+              <div class="sector-metrics">距200MA -45.2% · RSI 37 · 3M RS -33.7%</div>
+              
+                <div class="sector-temperature temp-no_data">
+                  ❓ 数据不足
+                  
+                </div>
+                
+              <div class="sector-comment">💭 技术 7.1 + ❓无基本面，AVAV 距 200MA -45%，10.3% 单一标的敞口过高，考虑 trim 至 7%</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🟢 买入候选</div>
+      <ul class="picks-list"><li><strong>KTOS</strong> <span class="pick-detail">RSI 37 · MA200 -46.8% · 20d -30.3%</span></li><li><strong>AVAV</strong> <span class="pick-detail">RSI 37 · MA200 -42.8% · 20d -29.0%</span></li></ul>
+    </div>
+    
+            </div>
+            
+            <div class="sector-card sector-extreme_oversold">
+              <div class="sector-header">
+                <span class="sector-emoji">🟢🟢</span>
+                <span class="sector-score">7</span>
+              </div>
+              <div class="sector-name">量子计算</div>
+              <div class="sector-ticker">IONQ+RGTI+QBTS+QUBT</div>
+              <div class="sector-label">严重超卖</div>
+              <div class="sector-metrics">距200MA -45.7% · RSI 32 · 3M RS -34.6%</div>
+              
+                <div class="sector-temperature temp-no_data">
+                  ❓ 数据不足
+                  
+                </div>
+                
+              <div class="sector-comment">💭 技术 7.0 + ❓无基本面，题材股 beta 爆炸，无持仓建议完全避开</div>
+              
+    <div class="sector-picks">
+      <div class="picks-label">🟢 买入候选</div>
+      <ul class="picks-list"><li><strong>QBTS</strong> <span class="pick-detail">RSI 31 · MA200 -57.7% · 20d -34.4%</span></li><li><strong>QUBT</strong> <span class="pick-detail">RSI 32 · MA200 -41.7% · 20d -29.2%</span></li><li><strong>RGTI</strong> <span class="pick-detail">RSI 33 · MA200 -47.2% · 20d -29.3%</span></li></ul>
     </div>
     
             </div>
@@ -595,18 +762,18 @@
               <div class="sector-name">BTC 矿企</div>
               <div class="sector-ticker">WGMI</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -57.0% · RSI 37 · 3M RS -29.1%</div>
+              <div class="sector-metrics">距200MA -52.7% · RSI 40 · 3M RS -26.1%</div>
               
                 <div class="sector-temperature temp-fair">
                   📈 估值合理
-                  <div class="temp-details">PE 7.7x</div>
+                  <div class="temp-details">PE 8.3x</div>
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 6.3)</div>
+              <div class="sector-comment">💭 技术 6.0 + 📈PE 8.3x，距 200MA -53% 极端超卖，与 BTC 现货共振</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>CLSK</strong> <span class="pick-detail">RSI 35 · MA200 -59.0% · 20d -37.9%</span></li><li><strong>BTBT</strong> <span class="pick-detail">RSI 35 · MA200 -66.1% · 20d -39.0%</span></li><li><strong>MARA</strong> <span class="pick-detail">RSI 40 · MA200 -51.8% · 20d -27.5%</span></li></ul>
+      <ul class="picks-list"><li><strong>BTBT</strong> <span class="pick-detail">RSI 30 · MA200 -67.9% · 20d -48.5%</span></li><li><strong>CLSK</strong> <span class="pick-detail">RSI 39 · MA200 -56.4% · 20d -37.2%</span></li><li><strong>CIFR</strong> <span class="pick-detail">RSI 41 · MA200 -66.1% · 20d -29.9%</span></li></ul>
     </div>
     
             </div>
@@ -614,95 +781,23 @@
             <div class="sector-card sector-extreme_oversold">
               <div class="sector-header">
                 <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">4</span>
-              </div>
-              <div class="sector-name">半导体设备</div>
-              <div class="sector-ticker">SOXX</div>
-              <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -23.3% · RSI 33 · 3M RS -17.2%</div>
-              
-                <div class="sector-temperature temp-fair">
-                  📈 估值合理
-                  <div class="temp-details">PE 26.1x · z=+0.9</div>
-                </div>
-                
-              <div class="sector-comment">💭 严重超卖 (评分 3.8)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>ASML</strong> <span class="pick-detail">RSI 32 · MA200 -20.9% · 20d -19.4%</span></li><li><strong>AMAT</strong> <span class="pick-detail">RSI 35 · MA200 -32.3% · 20d -19.8%</span></li><li><strong>LRCX</strong> <span class="pick-detail">RSI 36 · MA200 -35.3% · 20d -20.4%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-extreme_oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">4</span>
-              </div>
-              <div class="sector-name">光互连/网络</div>
-              <div class="sector-ticker">COHR+LITE+CIEN+ANET+CRDO</div>
-              <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -38.1% · RSI 37 · 3M RS -29.0%</div>
-              
-                <div class="sector-temperature temp-no_data">
-                  ❓ 数据不足
-                  
-                </div>
-                
-              <div class="sector-comment">💭 严重超卖 (评分 3.6)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>LITE</strong> <span class="pick-detail">RSI 30 · MA200 -43.6% · 20d -39.1%</span></li><li><strong>CRDO</strong> <span class="pick-detail">RSI 35 · MA200 -44.8% · 20d -32.2%</span></li><li><strong>CIEN</strong> <span class="pick-detail">RSI 39 · MA200 -42.4% · 20d -26.8%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-extreme_oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">4</span>
-              </div>
-              <div class="sector-name">商业航天</div>
-              <div class="sector-ticker">RKLB+ASTS+RDW</div>
-              <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -50.7% · RSI 37 · 3M RS -38.2%</div>
-              
-                <div class="sector-temperature temp-no_data">
-                  ❓ 数据不足
-                  
-                </div>
-                
-              <div class="sector-comment">💭 严重超卖 (评分 3.5)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>ASTS</strong> <span class="pick-detail">RSI 31 · MA200 -67.5% · 20d -41.5%</span></li><li><strong>RDW</strong> <span class="pick-detail">RSI 35 · MA200 -47.6% · 20d -32.4%</span></li><li><strong>RKLB</strong> <span class="pick-detail">RSI 44 · MA200 -41.6% · 20d -13.7%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-extreme_oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">3</span>
+                <span class="sector-score">6</span>
               </div>
               <div class="sector-name">核 / SMR</div>
               <div class="sector-ticker">OKLO+SMR+NNE+NLR</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -48.9% · RSI 35 · 3M RS -35.1%</div>
+              <div class="sector-metrics">距200MA -45.8% · RSI 37 · 3M RS -36.9%</div>
               
                 <div class="sector-temperature temp-no_data">
                   ❓ 数据不足
                   
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 2.9)</div>
+              <div class="sector-comment">💭 技术 5.9 + ❓无基本面，OKLO/SMR 杀估值 -45%，LEU 持仓 2.2% 可持</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>SMR</strong> <span class="pick-detail">RSI 26 · MA200 -65.7% · 20d -37.5%</span></li><li><strong>NLR</strong> <span class="pick-detail">RSI 32 · MA200 -36.8% · 20d -15.4%</span></li><li><strong>NNE</strong> <span class="pick-detail">RSI 39 · MA200 -54.7% · 20d -25.2%</span></li></ul>
+      <ul class="picks-list"><li><strong>SMR</strong> <span class="pick-detail">RSI 25 · MA200 -63.5% · 20d -41.2%</span></li><li><strong>NNE</strong> <span class="pick-detail">RSI 38 · MA200 -51.6% · 20d -21.9%</span></li><li><strong>NLR</strong> <span class="pick-detail">RSI 39 · MA200 -32.6% · 20d -15.5%</span></li></ul>
     </div>
     
             </div>
@@ -710,47 +805,23 @@
             <div class="sector-card sector-extreme_oversold">
               <div class="sector-header">
                 <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">3</span>
-              </div>
-              <div class="sector-name">Neocloud</div>
-              <div class="sector-ticker">CRWV+NBIS+IREN+APLD+CIFR</div>
-              <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -60.9% · RSI 34 · 3M RS -51.9%</div>
-              
-                <div class="sector-temperature temp-no_data">
-                  ❓ 数据不足
-                  
-                </div>
-                
-              <div class="sector-comment">💭 严重超卖 (评分 2.7)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>IREN</strong> <span class="pick-detail">RSI 29 · MA200 -71.7% · 20d -52.5%</span></li><li><strong>NBIS</strong> <span class="pick-detail">RSI 32 · MA200 -54.8% · 20d -48.8%</span></li><li><strong>APLD</strong> <span class="pick-detail">RSI 35 · MA200 -61.5% · 20d -37.0%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-extreme_oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">3</span>
+                <span class="sector-score">6</span>
               </div>
               <div class="sector-name">加密交易所/经纪</div>
               <div class="sector-ticker">COIN+HOOD+MSTR</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -37.1% · RSI 22 · 3M RS -14.1%</div>
+              <div class="sector-metrics">距200MA -32.5% · RSI 25 · 3M RS -13.8%</div>
               
                 <div class="sector-temperature temp-fair">
                   📈 估值合理
-                  <div class="temp-details">PE 30.4x · z=+0.7 · EPS rev +2.6% · PEG 0.5</div>
+                  <div class="temp-details">PE 33.5x · z=+1.0 · EPS rev -0.3% · PEG 0.6</div>
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 2.7)</div>
+              <div class="sector-comment">💭 技术 5.6 + 📈PEG 0.58 估值便宜，HOOD/CRCL 持仓 10.7% 深度超卖，RSI 25 极度 oversold，不砍</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>MSTR</strong> <span class="pick-detail">RSI 17 · MA200 -41.0% · 20d -46.7%</span></li><li><strong>COIN</strong> <span class="pick-detail">RSI 26 · MA200 -40.9% · 20d -38.0%</span></li><li><strong>HOOD</strong> <span class="pick-detail">RSI 26 · MA200 -31.7% · 20d -34.6%</span></li></ul>
+      <ul class="picks-list"><li><strong>MSTR</strong> <span class="pick-detail">RSI 17 · MA200 -37.6% · 20d -42.4%</span></li><li><strong>COIN</strong> <span class="pick-detail">RSI 28 · MA200 -37.5% · 20d -33.4%</span></li><li><strong>HOOD</strong> <span class="pick-detail">RSI 33 · MA200 -25.1% · 20d -25.8%</span></li></ul>
     </div>
     
             </div>
@@ -758,23 +829,23 @@
             <div class="sector-card sector-extreme_oversold">
               <div class="sector-header">
                 <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">2</span>
+                <span class="sector-score">4</span>
               </div>
-              <div class="sector-name">量子计算</div>
-              <div class="sector-ticker">IONQ+RGTI+QBTS+QUBT</div>
+              <div class="sector-name">Neocloud</div>
+              <div class="sector-ticker">CRWV+NBIS+IREN+APLD+CIFR</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -53.9% · RSI 33 · 3M RS -40.3%</div>
+              <div class="sector-metrics">距200MA -56.5% · RSI 38 · 3M RS -50.5%</div>
               
                 <div class="sector-temperature temp-no_data">
                   ❓ 数据不足
                   
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 2.5)</div>
+              <div class="sector-comment">💭 技术 4.3 + ❓无基本面，RS_3m -50.5 最惨板块，无持仓不要抄底</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>QUBT</strong> <span class="pick-detail">RSI 29 · MA200 -47.4% · 20d -32.9%</span></li><li><strong>QBTS</strong> <span class="pick-detail">RSI 31 · MA200 -64.2% · 20d -44.1%</span></li><li><strong>RGTI</strong> <span class="pick-detail">RSI 34 · MA200 -56.2% · 20d -37.9%</span></li></ul>
+      <ul class="picks-list"><li><strong>IREN</strong> <span class="pick-detail">RSI 27 · MA200 -66.9% · 20d -48.1%</span></li><li><strong>NBIS</strong> <span class="pick-detail">RSI 37 · MA200 -50.2% · 20d -48.0%</span></li><li><strong>APLD</strong> <span class="pick-detail">RSI 41 · MA200 -55.7% · 20d -33.1%</span></li></ul>
     </div>
     
             </div>
@@ -782,71 +853,23 @@
             <div class="sector-card sector-extreme_oversold">
               <div class="sector-header">
                 <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">2</span>
-              </div>
-              <div class="sector-name">AI 半导体</div>
-              <div class="sector-ticker">SMH</div>
-              <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -23.8% · RSI 29 · 3M RS -17.2%</div>
-              
-                <div class="sector-temperature temp-fair">
-                  📈 估值合理
-                  <div class="temp-details">PE 21.6x · z=-0.6</div>
-                </div>
-                
-              <div class="sector-comment">💭 严重超卖 (评分 2.4)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>NVDA</strong> <span class="pick-detail">RSI 14 · MA200 -38.3% · 20d -40.5%</span></li><li><strong>MRVL</strong> <span class="pick-detail">RSI 31 · MA200 -35.2% · 20d -46.5%</span></li><li><strong>TSM</strong> <span class="pick-detail">RSI 32 · MA200 -21.0% · 20d -23.9%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-extreme_oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">2</span>
-              </div>
-              <div class="sector-name">数据中心自部署电力</div>
-              <div class="sector-ticker">FLNC+FCEL+BE+GEV</div>
-              <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -43.8% · RSI 33 · 3M RS -34.8%</div>
-              
-                <div class="sector-temperature temp-no_data">
-                  ❓ 数据不足
-                  
-                </div>
-                
-              <div class="sector-comment">💭 严重超卖 (评分 2.4)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>FLNC</strong> <span class="pick-detail">RSI 30 · MA200 -74.8% · 20d -38.1%</span></li><li><strong>FCEL</strong> <span class="pick-detail">RSI 32 · MA200 -55.4% · 20d -39.8%</span></li><li><strong>GEV</strong> <span class="pick-detail">RSI 33 · MA200 -26.5% · 20d -14.2%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-extreme_oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">2</span>
+                <span class="sector-score">3</span>
               </div>
               <div class="sector-name">BTC 现货</div>
               <div class="sector-ticker">IBIT</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -19.2% · RSI 16 · 3M RS -16.4%</div>
+              <div class="sector-metrics">距200MA -16.9% · RSI 18 · 3M RS -17.5%</div>
               
                 <div class="sector-temperature temp-no_data">
                   ❓ 数据不足
                   
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 1.6)</div>
+              <div class="sector-comment">💭 技术 2.8 + ❓无基本面，BTC RSI 17.7 极端超卖，contrarian 信号但等 trend 翻正</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>FBTC</strong> <span class="pick-detail">RSI 16 · MA200 -19.4% · 20d -28.4%</span></li><li><strong>IBIT</strong> <span class="pick-detail">RSI 16 · MA200 -19.2% · 20d -28.1%</span></li><li><strong>MSTR</strong> <span class="pick-detail">RSI 17 · MA200 -41.0% · 20d -46.7%</span></li></ul>
+      <ul class="picks-list"><li><strong>MSTR</strong> <span class="pick-detail">RSI 17 · MA200 -37.6% · 20d -42.4%</span></li><li><strong>IBIT</strong> <span class="pick-detail">RSI 18 · MA200 -16.9% · 20d -25.9%</span></li><li><strong>FBTC</strong> <span class="pick-detail">RSI 18 · MA200 -17.0% · 20d -26.0%</span></li></ul>
     </div>
     
             </div>
@@ -854,47 +877,23 @@
             <div class="sector-card sector-extreme_oversold">
               <div class="sector-header">
                 <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">1</span>
+                <span class="sector-score">2</span>
               </div>
               <div class="sector-name">存储</div>
               <div class="sector-ticker">MU+SNDK+WDC+STX</div>
               <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -30.5% · RSI 30 · 3M RS -33.0%</div>
+              <div class="sector-metrics">距200MA -30.0% · RSI 30 · 3M RS -36.7%</div>
               
                 <div class="sector-temperature temp-no_data">
                   ❓ 数据不足
                   
                 </div>
                 
-              <div class="sector-comment">💭 严重超卖 (评分 1.4)</div>
+              <div class="sector-comment">💭 技术 1.5 + ❓无基本面，MU 距 200MA -30% 但内存周期仍强，deeply oversold watch</div>
               
     <div class="sector-picks">
       <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>SNDK</strong> <span class="pick-detail">RSI 28 · MA200 -41.3% · 20d -40.1%</span></li><li><strong>MU</strong> <span class="pick-detail">RSI 30 · MA200 -23.1% · 20d -32.2%</span></li><li><strong>STX</strong> <span class="pick-detail">RSI 33 · MA200 -35.0% · 20d -27.5%</span></li></ul>
-    </div>
-    
-            </div>
-            
-            <div class="sector-card sector-extreme_oversold">
-              <div class="sector-header">
-                <span class="sector-emoji">🟢🟢</span>
-                <span class="sector-score">0</span>
-              </div>
-              <div class="sector-name">无人机</div>
-              <div class="sector-ticker">AVAV+KTOS</div>
-              <div class="sector-label">严重超卖</div>
-              <div class="sector-metrics">距200MA -52.0% · RSI 25 · 3M RS -36.5%</div>
-              
-                <div class="sector-temperature temp-no_data">
-                  ❓ 数据不足
-                  
-                </div>
-                
-              <div class="sector-comment">💭 严重超卖 (评分 0.1)</div>
-              
-    <div class="sector-picks">
-      <div class="picks-label">🟢 买入候选</div>
-      <ul class="picks-list"><li><strong>KTOS</strong> <span class="pick-detail">RSI 22 · MA200 -54.0% · 20d -30.5%</span></li><li><strong>AVAV</strong> <span class="pick-detail">RSI 30 · MA200 -49.2% · 20d -29.6%</span></li></ul>
+      <ul class="picks-list"><li><strong>SNDK</strong> <span class="pick-detail">RSI 28 · MA200 -41.3% · 20d -40.1%</span></li><li><strong>MU</strong> <span class="pick-detail">RSI 47 · MA200 -16.8% · 20d -30.8%</span></li><li><strong>STX</strong> <span class="pick-detail">RSI 56 · MA200 -27.7% · 20d -27.2%</span></li></ul>
     </div>
     
             </div>
@@ -907,11 +906,11 @@
               <h3>最近 30 个交易日评分趋势</h3>
               <svg viewBox="0 0 600 80" preserveAspectRatio="none" style="width:100%;height:80px;">
                 <line x1="0" y1="40.0" x2="600" y2="40.0" stroke="#ccc" stroke-dasharray="2,2"/>
-                <polyline points="0.0,21.1 20.7,17.7 41.4,17.4 62.1,21.0 82.8,21.0 103.4,17.2 124.1,20.2 144.8,24.9 165.5,25.6 186.2,20.7 206.9,21.6 227.6,26.6 248.3,26.1 269.0,21.1 289.7,13.0 310.3,13.3 331.0,17.1 351.7,19.1 372.4,18.9 393.1,20.4 413.8,21.3 434.5,19.4 455.2,19.5 475.9,18.6 496.6,29.8 517.2,31.5 537.9,34.7 558.6,41.0 579.3,33.0 600.0,56.4" fill="none" stroke="#333" stroke-width="1.5"/>
+                <polyline points="0.0,17.7 20.7,17.4 41.4,21.0 62.1,21.0 82.8,17.2 103.4,20.2 124.1,24.9 144.8,25.6 165.5,20.7 186.2,21.6 206.9,26.6 227.6,26.1 248.3,21.1 269.0,13.0 289.7,13.3 310.3,17.1 331.0,19.1 351.7,18.9 372.4,20.4 393.1,21.3 413.8,19.4 434.5,19.5 455.2,18.6 475.9,29.8 496.6,31.5 517.2,34.7 537.9,41.0 558.6,33.0 579.3,56.4 600.0,42.6" fill="none" stroke="#333" stroke-width="1.5"/>
               </svg>
               <div class="history-axis">
-                <span>2026-07-09</span>
-                <span>2026-11-23</span>
+                <span>2026-07-10</span>
+                <span>2026-11-30</span>
               </div>
             </div>
             
@@ -1051,18 +1050,18 @@
             </tr>
             
             <tr>
-              <td><strong>公用事业</strong></td>
-              <td><code>XLU</code></td>
-              <td>能源公用</td>
-              <td class="components-cell">NEE SO DUK AEP</td>
-              <td>vs SPY</td>
+              <td><strong>GLP-1 减重药</strong></td>
+              <td><code>LLY+NVO+VKTX</code></td>
+              <td>医疗</td>
+              <td class="components-cell">LLY NVO VKTX</td>
+              <td>vs XLV</td>
             </tr>
             
             <tr>
-              <td><strong>金融</strong></td>
-              <td><code>XLF</code></td>
-              <td>金融</td>
-              <td class="components-cell">JPM BAC WFC</td>
+              <td><strong>房屋建造</strong></td>
+              <td><code>XHB</code></td>
+              <td>消费工业</td>
+              <td class="components-cell">DHI LEN PHM (利率敏感)</td>
               <td>vs SPY</td>
             </tr>
             
@@ -1075,34 +1074,18 @@
             </tr>
             
             <tr>
-              <td><strong>房屋建造</strong></td>
-              <td><code>XHB</code></td>
-              <td>消费工业</td>
-              <td class="components-cell">DHI LEN PHM (利率敏感)</td>
+              <td><strong>金融</strong></td>
+              <td><code>XLF</code></td>
+              <td>金融</td>
+              <td class="components-cell">JPM BAC WFC</td>
               <td>vs SPY</td>
             </tr>
             
             <tr>
-              <td><strong>GLP-1 减重药</strong></td>
-              <td><code>LLY+NVO+VKTX</code></td>
-              <td>医疗</td>
-              <td class="components-cell">LLY NVO VKTX</td>
-              <td>vs XLV</td>
-            </tr>
-            
-            <tr>
-              <td><strong>商用航空</strong></td>
-              <td><code>BA+RTX+TDG+HEI</code></td>
-              <td>消费工业</td>
-              <td class="components-cell">BA RTX TDG HEI</td>
-              <td>vs SPY</td>
-            </tr>
-            
-            <tr>
-              <td><strong>传统能源</strong></td>
-              <td><code>XLE</code></td>
+              <td><strong>公用事业</strong></td>
+              <td><code>XLU</code></td>
               <td>能源公用</td>
-              <td class="components-cell">XOM CVX EOG</td>
+              <td class="components-cell">NEE SO DUK AEP</td>
               <td>vs SPY</td>
             </tr>
             
@@ -1115,6 +1098,14 @@
             </tr>
             
             <tr>
+              <td><strong>商用航空</strong></td>
+              <td><code>BA+RTX+TDG+HEI</code></td>
+              <td>消费工业</td>
+              <td class="components-cell">BA RTX TDG HEI</td>
+              <td>vs SPY</td>
+            </tr>
+            
+            <tr>
               <td><strong>工业</strong></td>
               <td><code>XLI</code></td>
               <td>消费工业</td>
@@ -1123,10 +1114,10 @@
             </tr>
             
             <tr>
-              <td><strong>AI 电力</strong></td>
-              <td><code>CEG+TLN+VST</code></td>
-              <td>AI电力</td>
-              <td class="components-cell">CEG TLN VST</td>
+              <td><strong>传统能源</strong></td>
+              <td><code>XLE</code></td>
+              <td>能源公用</td>
+              <td class="components-cell">XOM CVX EOG</td>
               <td>vs SPY</td>
             </tr>
             
@@ -1139,6 +1130,14 @@
             </tr>
             
             <tr>
+              <td><strong>AI 电力</strong></td>
+              <td><code>CEG+TLN+VST</code></td>
+              <td>AI电力</td>
+              <td class="components-cell">CEG TLN VST</td>
+              <td>vs SPY</td>
+            </tr>
+            
+            <tr>
               <td><strong>Medicare Advantage</strong></td>
               <td><code>HUM+UNH+CVS+CI+ELV</code></td>
               <td>医疗</td>
@@ -1147,34 +1146,10 @@
             </tr>
             
             <tr>
-              <td><strong>AI 电力设备</strong></td>
-              <td><code>ETN+PWR+VICOR+AEIS</code></td>
-              <td>AI数据中心</td>
-              <td class="components-cell">ETN PWR VICOR AEIS</td>
-              <td>vs SPY</td>
-            </tr>
-            
-            <tr>
-              <td><strong>自动驾驶/机器人</strong></td>
-              <td><code>TSLA+UBER+MBLY+AMBA+SYM</code></td>
-              <td>自主系统</td>
-              <td class="components-cell">TSLA UBER MBLY AMBA SYM</td>
-              <td>vs QQQ</td>
-            </tr>
-            
-            <tr>
               <td><strong>中概互联</strong></td>
               <td><code>KWEB</code></td>
               <td>中国新兴市场</td>
               <td class="components-cell">BABA PDD JD TCEHY</td>
-              <td>vs SPY</td>
-            </tr>
-            
-            <tr>
-              <td><strong>数据中心冷却</strong></td>
-              <td><code>VRT+MOD</code></td>
-              <td>AI数据中心</td>
-              <td class="components-cell">VRT MOD</td>
               <td>vs SPY</td>
             </tr>
             
@@ -1187,11 +1162,19 @@
             </tr>
             
             <tr>
-              <td><strong>BTC 矿企</strong></td>
-              <td><code>WGMI</code></td>
-              <td>加密BTC</td>
-              <td class="components-cell">MARA RIOT CLSK BTBT</td>
-              <td>vs IBIT</td>
+              <td><strong>AI 电力设备</strong></td>
+              <td><code>ETN+PWR+VICOR+AEIS</code></td>
+              <td>AI数据中心</td>
+              <td class="components-cell">ETN PWR VICOR AEIS</td>
+              <td>vs SPY</td>
+            </tr>
+            
+            <tr>
+              <td><strong>数据中心冷却</strong></td>
+              <td><code>VRT+MOD</code></td>
+              <td>AI数据中心</td>
+              <td class="components-cell">VRT MOD</td>
+              <td>vs SPY</td>
             </tr>
             
             <tr>
@@ -1203,10 +1186,34 @@
             </tr>
             
             <tr>
+              <td><strong>AI 半导体</strong></td>
+              <td><code>SMH</code></td>
+              <td>AI物理层</td>
+              <td class="components-cell">NVDA AMD AVGO MRVL TSM</td>
+              <td>vs SPY</td>
+            </tr>
+            
+            <tr>
+              <td><strong>自动驾驶/机器人</strong></td>
+              <td><code>TSLA+UBER+MBLY+AMBA+SYM</code></td>
+              <td>自主系统</td>
+              <td class="components-cell">TSLA UBER MBLY AMBA SYM</td>
+              <td>vs QQQ</td>
+            </tr>
+            
+            <tr>
               <td><strong>光互连/网络</strong></td>
               <td><code>COHR+LITE+CIEN+ANET+CRDO</code></td>
               <td>AI物理层</td>
               <td class="components-cell">COHR LITE CIEN ANET CRDO</td>
+              <td>vs SPY</td>
+            </tr>
+            
+            <tr>
+              <td><strong>数据中心自部署电力</strong></td>
+              <td><code>FLNC+FCEL+BE+GEV</code></td>
+              <td>AI数据中心</td>
+              <td class="components-cell">FLNC FCEL BE GEV</td>
               <td>vs SPY</td>
             </tr>
             
@@ -1219,18 +1226,34 @@
             </tr>
             
             <tr>
-              <td><strong>核 / SMR</strong></td>
-              <td><code>OKLO+SMR+NNE+NLR</code></td>
-              <td>能源公用</td>
-              <td class="components-cell">OKLO SMR NNE NLR</td>
+              <td><strong>无人机</strong></td>
+              <td><code>AVAV+KTOS</code></td>
+              <td>无人机</td>
+              <td class="components-cell">AVAV KTOS</td>
               <td>vs SPY</td>
             </tr>
             
             <tr>
-              <td><strong>Neocloud</strong></td>
-              <td><code>CRWV+NBIS+IREN+APLD+CIFR</code></td>
-              <td>AI数据中心</td>
-              <td class="components-cell">CRWV NBIS IREN APLD CIFR</td>
+              <td><strong>量子计算</strong></td>
+              <td><code>IONQ+RGTI+QBTS+QUBT</code></td>
+              <td>AI物理层</td>
+              <td class="components-cell">IONQ RGTI QBTS QUBT</td>
+              <td>vs QQQ</td>
+            </tr>
+            
+            <tr>
+              <td><strong>BTC 矿企</strong></td>
+              <td><code>WGMI</code></td>
+              <td>加密BTC</td>
+              <td class="components-cell">MARA RIOT CLSK BTBT</td>
+              <td>vs IBIT</td>
+            </tr>
+            
+            <tr>
+              <td><strong>核 / SMR</strong></td>
+              <td><code>OKLO+SMR+NNE+NLR</code></td>
+              <td>能源公用</td>
+              <td class="components-cell">OKLO SMR NNE NLR</td>
               <td>vs SPY</td>
             </tr>
             
@@ -1243,26 +1266,10 @@
             </tr>
             
             <tr>
-              <td><strong>量子计算</strong></td>
-              <td><code>IONQ+RGTI+QBTS+QUBT</code></td>
-              <td>AI物理层</td>
-              <td class="components-cell">IONQ RGTI QBTS QUBT</td>
-              <td>vs QQQ</td>
-            </tr>
-            
-            <tr>
-              <td><strong>AI 半导体</strong></td>
-              <td><code>SMH</code></td>
-              <td>AI物理层</td>
-              <td class="components-cell">NVDA AMD AVGO MRVL TSM</td>
-              <td>vs SPY</td>
-            </tr>
-            
-            <tr>
-              <td><strong>数据中心自部署电力</strong></td>
-              <td><code>FLNC+FCEL+BE+GEV</code></td>
+              <td><strong>Neocloud</strong></td>
+              <td><code>CRWV+NBIS+IREN+APLD+CIFR</code></td>
               <td>AI数据中心</td>
-              <td class="components-cell">FLNC FCEL BE GEV</td>
+              <td class="components-cell">CRWV NBIS IREN APLD CIFR</td>
               <td>vs SPY</td>
             </tr>
             
@@ -1279,14 +1286,6 @@
               <td><code>MU+SNDK+WDC+STX</code></td>
               <td>存储</td>
               <td class="components-cell">MU SNDK WDC STX</td>
-              <td>vs SPY</td>
-            </tr>
-            
-            <tr>
-              <td><strong>无人机</strong></td>
-              <td><code>AVAV+KTOS</code></td>
-              <td>无人机</td>
-              <td class="components-cell">AVAV KTOS</td>
               <td>vs SPY</td>
             </tr>
             </tbody>
@@ -1347,7 +1346,7 @@
 
 <footer>
   <p>评分系统由 Aaron 设计，Claude Opus 4.7 生成分析</p>
-  <p>数据更新时间：2026-11-23T10:07:52.387092Z</p>
+  <p>数据更新时间：2026-11-30T10:54:39.915190Z</p>
   <p>本报告仅供参考，不构成投资建议</p>
   <p><a href="archive/">📁 查看历史快照</a></p>
 </footer>

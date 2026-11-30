@@ -2294,5 +2294,33 @@
       "AAII_spread": -8.9,
       "CTA_proxy_pct": 0
     }
+  },
+  {
+    "as_of": "2026-11-30",
+    "timestamp_utc": "2026-11-30T10:54:39.915190Z",
+    "composite_score": 46.8,
+    "status_label": "中性",
+    "status_zone": "neutral",
+    "dimension_scores": {
+      "volatility": 71.2,
+      "sentiment": 30.4,
+      "spx_breadth": 40.7,
+      "credit": 77.2,
+      "ndx": 43.6,
+      "cta": 10.0,
+      "momentum": 46.2
+    },
+    "headline": "评分 46.8（中性）— 信用稳固但 AI 链条深度超卖",
+    "verdict": "脱离超卖、信用护航，持仓不动并在 AI 深度超卖链条做战术加仓，拒绝在 F&G 25 时砍仓",
+    "key_indicators_snapshot": {
+      "VIX": 23.4,
+      "VXN": 33.34,
+      "SPX": 7297.49,
+      "NDX": 26726.39,
+      "HY_OAS": 377.0,
+      "fear_greed": 24.9,
+      "AAII_spread": -8.3,
+      "CTA_proxy_pct": 10.0
+    }
   }
 ]
