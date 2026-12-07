@@ -2322,5 +2322,33 @@
       "AAII_spread": -8.3,
       "CTA_proxy_pct": 10.0
     }
+  },
+  {
+    "as_of": "2026-12-07",
+    "timestamp_utc": "2026-12-07T10:52:03.473357Z",
+    "composite_score": 48.2,
+    "status_label": "中性",
+    "status_zone": "neutral",
+    "dimension_scores": {
+      "volatility": 76.0,
+      "sentiment": 47.4,
+      "spx_breadth": 41.1,
+      "credit": 82.2,
+      "ndx": 32.6,
+      "cta": 10.0,
+      "momentum": 38.1
+    },
+    "headline": "评分 48.2 (中性) — Claude 分析失败",
+    "verdict": "Claude 分析失败请检查 GitHub Actions 日志",
+    "key_indicators_snapshot": {
+      "VIX": 22.28,
+      "VXN": 30.33,
+      "SPX": 7297.07,
+      "NDX": 26895.39,
+      "HY_OAS": 348.0,
+      "fear_greed": 39.8,
+      "AAII_spread": 8.0,
+      "CTA_proxy_pct": 10.0
+    }
   }
 ]
