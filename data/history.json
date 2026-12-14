@@ -2350,5 +2350,33 @@
       "AAII_spread": 8.0,
       "CTA_proxy_pct": 10.0
     }
+  },
+  {
+    "as_of": "2026-12-14",
+    "timestamp_utc": "2026-12-14T16:43:22.562116Z",
+    "composite_score": 45.3,
+    "status_label": "中性",
+    "status_zone": "neutral",
+    "dimension_scores": {
+      "volatility": 77.1,
+      "sentiment": 37.7,
+      "spx_breadth": 29.0,
+      "credit": 76.9,
+      "ndx": 38.7,
+      "cta": 10.0,
+      "momentum": 36.4
+    },
+    "headline": "评分 45.3 (中性偏弱) — 广度崩塌，科技深度超卖",
+    "verdict": "内部已超卖、信号接近触发但未到位；按兵不动、备好弹药、等 VIX spike 或 FOMC 后行动。",
+    "key_indicators_snapshot": {
+      "VIX": 22.25,
+      "VXN": 28.82,
+      "SPX": 7070.1,
+      "NDX": 26391.13,
+      "HY_OAS": 380.0,
+      "fear_greed": 26.1,
+      "AAII_spread": 5.7,
+      "CTA_proxy_pct": 10.0
+    }
   }
 ]
