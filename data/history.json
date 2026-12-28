@@ -2406,5 +2406,33 @@
       "AAII_spread": -1.0,
       "CTA_proxy_pct": 20.0
     }
+  },
+  {
+    "as_of": "2026-12-28",
+    "timestamp_utc": "2026-12-28T09:11:22.066574Z",
+    "composite_score": 64.2,
+    "status_label": "偏超买",
+    "status_zone": "moderate_overbought",
+    "dimension_scores": {
+      "volatility": 93.0,
+      "sentiment": 56.6,
+      "spx_breadth": 52.0,
+      "credit": 80.5,
+      "ndx": 50.9,
+      "cta": 50.0,
+      "momentum": 55.8
+    },
+    "headline": "评分 64.2 (偏超买) — 一周跳升 9 分，但内部严重分化",
+    "verdict": "反弹进入第二阶段（仓位回补），但分化加剧——持仓不动，不追 88+ 板块，年末保留弹药。",
+    "key_indicators_snapshot": {
+      "VIX": 17.03,
+      "VXN": 20.14,
+      "SPX": 7430.93,
+      "NDX": 28003.51,
+      "HY_OAS": 355.0,
+      "fear_greed": 54.3,
+      "AAII_spread": 8.3,
+      "CTA_proxy_pct": 50.0
+    }
   }
 ]
